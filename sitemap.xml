@@ -461,7 +461,7 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2025/09/08/Tools/setup-%E5%B7%A5%E5%85%B7%E6%8E%A8%E8%8D%90/vpn-trojan-go/</loc>
+    <loc>https://akabane71.github.io/2025/11/26/Tools/setup-%E5%B7%A5%E5%85%B7%E6%8E%A8%E8%8D%90/v2ray-server/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -470,7 +470,7 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2025/11/26/Tools/setup-%E5%B7%A5%E5%85%B7%E6%8E%A8%E8%8D%90/v2ray-server/</loc>
+    <loc>https://akabane71.github.io/2025/09/08/Tools/setup-%E5%B7%A5%E5%85%B7%E6%8E%A8%E8%8D%90/vpn-trojan-go/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -803,7 +803,7 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2025/07/15/Python/env-control/python-uv/</loc>
+    <loc>https://akabane71.github.io/2024/09/06/Python/basics/python-venv-conda/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -812,7 +812,7 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2024/09/06/Python/basics/python-venv-conda/</loc>
+    <loc>https://akabane71.github.io/2025/07/15/Python/env-control/python-uv/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -1397,7 +1397,7 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2026/12/03/ML/ai-infra/03-CUDA%E4%B8%8E%E7%AE%97%E5%AD%90%E5%BC%80%E5%8F%91/</loc>
+    <loc>https://akabane71.github.io/2026/12/03/ML/ai-infra/02-%E9%AB%98%E6%80%A7%E8%83%BD%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%9B%86%E7%BE%A4%E4%BA%92%E8%81%94/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -1406,7 +1406,7 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2026/12/03/ML/ai-infra/02-%E9%AB%98%E6%80%A7%E8%83%BD%E7%BD%91%E7%BB%9C%E4%B8%8E%E9%9B%86%E7%BE%A4%E4%BA%92%E8%81%94/</loc>
+    <loc>https://akabane71.github.io/2026/12/03/ML/ai-infra/03-CUDA%E4%B8%8E%E7%AE%97%E5%AD%90%E5%BC%80%E5%8F%91/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -1433,7 +1433,7 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2026/12/03/ML/ai-infra/07-%E9%9B%86%E7%BE%A4%E8%B0%83%E5%BA%A6%E4%B8%8E%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86/</loc>
+    <loc>https://akabane71.github.io/2026/12/03/ML/ai-infra/06-%E6%A8%A1%E5%9E%8B%E5%8E%8B%E7%BC%A9%E4%B8%8E%E9%87%8F%E5%8C%96/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -1442,7 +1442,7 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2026/12/03/ML/ai-infra/06-%E6%A8%A1%E5%9E%8B%E5%8E%8B%E7%BC%A9%E4%B8%8E%E9%87%8F%E5%8C%96/</loc>
+    <loc>https://akabane71.github.io/2026/12/03/ML/ai-infra/07-%E9%9B%86%E7%BE%A4%E8%B0%83%E5%BA%A6%E4%B8%8E%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -1568,33 +1568,6 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2026/01/16/Life/jellyfin%E5%BD%B1%E5%89%A7%E4%B9%8B%E6%97%85/jellyfin/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2025/09/24/Life/%E5%9B%9E%E5%BF%86/robotCup%E6%99%8B%E6%B1%9F-2024-5/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2026/05/31/Life/%E6%91%84%E5%BD%B1/%E6%91%84%E5%BD%B1%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5%E5%AD%A6%E4%B9%A0-01%EF%BC%9A%E6%9B%9D%E5%85%89%E3%80%81%E9%95%9C%E5%A4%B4%E3%80%81%E7%94%BB%E5%B9%85%E4%B8%8E%E7%9B%B8%E6%9C%BA%E6%8C%A1%E4%BD%8D/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://akabane71.github.io/2026/05/31/Life/%E6%91%84%E5%BD%B1/%E6%91%84%E5%BD%B1%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5%E5%AD%A6%E4%B9%A0-02%EF%BC%9A%E5%85%89%E5%9C%88%E3%80%81%E5%BF%AB%E9%97%A8%E3%80%81ISO%20%E7%9A%84%E5%AE%9E%E6%8B%8D%E5%BA%94%E7%94%A8/</loc>
     
     <lastmod>2026-12-08</lastmod>
@@ -1703,6 +1676,105 @@
   </url>
   
   <url>
+    <loc>https://akabane71.github.io/2024/08/28/Go/config/go-viper/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2024/09/06/Go/config/go-zap/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2024/09/06/Go/gin/go-gin-scaffold/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2024/10/04/Go/grpc/grpc-4mods/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2024/10/05/Go/grpc/grpc-interceptor/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2024/10/05/Go/grpc/grpc-metadata/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2025/03/13/Go/grpc/grpc-resolver/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2026/01/16/Life/jellyfin%E5%BD%B1%E5%89%A7%E4%B9%8B%E6%97%85/jellyfin/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2025/09/24/Life/%E5%9B%9E%E5%BF%86/robotCup%E6%99%8B%E6%B1%9F-2024-5/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2026/05/31/Life/%E6%91%84%E5%BD%B1/%E6%91%84%E5%BD%B1%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5%E5%AD%A6%E4%B9%A0-01%EF%BC%9A%E6%9B%9D%E5%85%89%E3%80%81%E9%95%9C%E5%A4%B4%E3%80%81%E7%94%BB%E5%B9%85%E4%B8%8E%E7%9B%B8%E6%9C%BA%E6%8C%A1%E4%BD%8D/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2024/09/05/Go/basic/go-channel/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://akabane71.github.io/2024/09/05/Go/basic/go-crypto-cipher/</loc>
     
     <lastmod>2026-12-08</lastmod>
@@ -1793,69 +1865,6 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2024/08/28/Go/config/go-viper/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2024/09/06/Go/config/go-zap/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2024/09/06/Go/gin/go-gin-scaffold/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2024/10/04/Go/grpc/grpc-4mods/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2024/10/05/Go/grpc/grpc-interceptor/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2024/10/05/Go/grpc/grpc-metadata/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2025/03/13/Go/grpc/grpc-resolver/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://akabane71.github.io/2024/09/11/C++/cplus-module/</loc>
     
     <lastmod>2026-12-08</lastmod>
@@ -1866,24 +1875,6 @@
   
   <url>
     <loc>https://akabane71.github.io/2025/02/28/C++/tensorRT-cpp/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2026/12/08/Book/01-%E6%95%B0%E6%8D%AE%E5%AF%86%E9%9B%86%E5%9E%8B%E5%BA%94%E7%94%A8%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/readme/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/2025/08/26/C++/cmake/cmake-base/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -2018,15 +2009,6 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/2024/09/05/Go/basic/go-channel/</loc>
-    
-    <lastmod>2026-12-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://akabane71.github.io/2025/08/14/CloudServer/Azure/m365/azure-m365-graph/</loc>
     
     <lastmod>2026-12-08</lastmod>
@@ -2091,6 +2073,24 @@
   
   <url>
     <loc>https://akabane71.github.io/2026/07/23/AI-Native/loop-engineering/loop-engineering/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2026/12/08/Book/01-%E6%95%B0%E6%8D%AE%E5%AF%86%E9%9B%86%E5%9E%8B%E5%BA%94%E7%94%A8%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/readme/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/2025/08/26/C++/cmake/cmake-base/</loc>
     
     <lastmod>2026-12-08</lastmod>
     
@@ -3300,6 +3300,13 @@
   </url>
   
   <url>
+    <loc>https://akabane71.github.io/tags/nccl/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://akabane71.github.io/tags/cuda/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -3308,13 +3315,6 @@
   
   <url>
     <loc>https://akabane71.github.io/tags/triton/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/tags/nccl/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3342,6 +3342,13 @@
   </url>
   
   <url>
+    <loc>https://akabane71.github.io/tags/quantization/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://akabane71.github.io/tags/kubernetes/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -3350,13 +3357,6 @@
   
   <url>
     <loc>https://akabane71.github.io/tags/scheduling/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/tags/quantization/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3727,13 +3727,6 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/tags/uv/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://akabane71.github.io/tags/venv/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -3742,6 +3735,13 @@
   
   <url>
     <loc>https://akabane71.github.io/tags/conda/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://akabane71.github.io/tags/uv/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -3937,14 +3937,14 @@
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/tags/trojan-go/</loc>
+    <loc>https://akabane71.github.io/tags/v2ray/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://akabane71.github.io/tags/v2ray/</loc>
+    <loc>https://akabane71.github.io/tags/trojan-go/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -4240,6 +4240,13 @@
   </url>
   
   <url>
+    <loc>https://akabane71.github.io/categories/Go/grpc/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://akabane71.github.io/categories/ML/basic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -4255,13 +4262,6 @@
   
   <url>
     <loc>https://akabane71.github.io/categories/ML/llm/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://akabane71.github.io/categories/Go/grpc/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
